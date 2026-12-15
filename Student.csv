@@ -1,0 +1,9 @@
+students = [
+    ["Student ID", "Name", "Course", "Fee"],
+    [101, "Aarav", "Python", 5000],
+    [102, "Diya", "Web Development", 6500],
+    [103, "Rohan", "Data Science", 8000],
+    [104, "Meera", "Excel", 3000],
+    [105, "Kavya", "SQL", 4500],
+]
+106,Radha,ML,2300
